@@ -1,0 +1,12 @@
+---
+- name: Configure web server with Nginx
+  hosts: web_servers
+  become: yes
+  roles:
+    - nginx
+
+- name: Configure monitoring server with Prometheus and Grafana
+  hosts: monitoring_servers
+  become: yes
+  roles:
+    - monitoring
